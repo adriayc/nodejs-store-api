@@ -33,3 +33,11 @@ STORE API (Node.js, Express.js and MongoDB)
             $ npm uninstall PACKAGE-NAME
         + Uninstall a dev dependency
             $ npm uninstall PACKAGE_NAME --save-dev
+
+* Postman
+    - Create Workspace > Black workspace | Click 'Next' > Name: Ax2cDev | Select workspace type: Internal | Click 'Create'
+        + Create New Collection > Blank Collection > Name: store-api
+            * Add a request > Name: Get All Products | GET: http://localhost:3000/api/v1/products | Click 'Send'
+    
+    - Variables in this request > Globals
+        > URL         http://localhost:3000/

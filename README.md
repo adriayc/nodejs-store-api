@@ -16,3 +16,8 @@ MongoDB is a NoSQL database that stores data in a flexible, JSON-like format (ca
 - Store JSON
 - Easy to get started
 - Free cloud hosting - Atlas
+
+## Postman
+
+Postman is a tool for testing and developing APIs (Application Programming Interfaces).
+It allows developers to send HTTP requests (like: GET, POST, PUT, DELETE) to a server andd see the responses easily.
