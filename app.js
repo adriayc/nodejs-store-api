@@ -1,1 +1,34 @@
-console.log('Store API');
+require('dotenv').config();
+const express = require('express');
+// Middlewares
+const notFoundMiddleware = require('./middlewares/not-found');
+const errorHandlerMiddleware = require('./middlewares/error-handler');
+
+const app = express();
+
+// Middlewares
+app.use(express.json());
+
+// Routes
+app.get('/', (req, res) => {
+  res.send('<h1>Store API</h1><a href="/api/v1/products">products route</a>');
+});
+
+// Products route
+
+// Custom middlewares
+app.use(notFoundMiddleware);
+app.use(errorHandlerMiddleware);
+
+const port = process.env.PORT || 3000;
+
+const start = () => {
+  try {
+    // Listen port
+    app.listen(port, console.log(`Server is listening port ${port}...`));
+  } catch (error) {
+    console.log(error);
+  }
+};
+
+start();
