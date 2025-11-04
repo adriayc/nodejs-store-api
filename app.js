@@ -1,5 +1,7 @@
 require('dotenv').config();
 const express = require('express');
+// Connect DB
+const connectDB = require('./db/connect');
 // Middlewares
 const notFoundMiddleware = require('./middlewares/not-found');
 const errorHandlerMiddleware = require('./middlewares/error-handler');
@@ -22,8 +24,10 @@ app.use(errorHandlerMiddleware);
 
 const port = process.env.PORT || 3000;
 
-const start = () => {
+const start = async () => {
   try {
+    // Connect DB
+    await connectDB(process.env.MONGO_URI);
     // Listen port
     app.listen(port, console.log(`Server is listening port ${port}...`));
   } catch (error) {
