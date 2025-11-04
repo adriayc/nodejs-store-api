@@ -1,0 +1,18 @@
+# STORE API (Node.js, Express.js and MongoDB)
+
+## Node.js
+
+Node.js is an open-source, cross-platform JavaScript runtime environment that allows to run JavaScript code outside the browser - typically on a server.
+
+## Express.js
+
+Express.js is a minimal and flexible we application framework for Node.js that provides a set of powerful tools for building we servers and APIs easily.
+
+## MongoDB
+
+MongoDB is a NoSQL database that stores data in a flexible, JSON-like format (called documents) instead of traditional tables like SQL databases.
+
+- NoSQL, non relational db
+- Store JSON
+- Easy to get started
+- Free cloud hosting - Atlas
