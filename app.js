@@ -5,6 +5,8 @@ const connectDB = require('./db/connect');
 // Middlewares
 const notFoundMiddleware = require('./middlewares/not-found');
 const errorHandlerMiddleware = require('./middlewares/error-handler');
+// Routes
+const productsRouter = require('./routes/products');
 
 const app = express();
 
@@ -17,6 +19,7 @@ app.get('/', (req, res) => {
 });
 
 // Products route
+app.use('/api/v1/products', productsRouter);
 
 // Custom middlewares
 app.use(notFoundMiddleware);
