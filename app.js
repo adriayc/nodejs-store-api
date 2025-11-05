@@ -1,4 +1,5 @@
 require('dotenv').config();
+require('express-async-errors'); // Async errors
 const express = require('express');
 // Connect DB
 const connectDB = require('./db/connect');

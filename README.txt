@@ -21,12 +21,15 @@ STORE API (Node.js, Express.js and MongoDB)
     - Install dependencies
         + Express
             $ npm install express
+            $ npm install express@4.16.2 // support for express-async-errors
         + Mongoose
             $ npm install mongoose
         + Dotenv
             $ npm install dotenv
         + Nodemon
             $ npm install --save-dev nodemon
+        + ExpressJS Async Errors
+            $ npm i express-async-errors // support for express@4.16.2
 
     - Uninstall dependencies
         + Uninstall a single dependency
