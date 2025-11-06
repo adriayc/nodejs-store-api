@@ -44,3 +44,6 @@ STORE API (Node.js, Express.js and MongoDB)
     
     - Variables in this request > Globals
         > URL         http://localhost:3000/
+
+* Populate Database
+    $ node populate // Run a file
