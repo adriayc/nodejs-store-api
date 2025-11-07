@@ -47,8 +47,9 @@ STORE API (Node.js, Express.js and MongoDB)
 
     - HTTP request (With and without params)
         + Get All Products
-            > GET: {{URL}}/products                     => Click 'Send'
-            > GET: {{URL}}/products?featured=true       => Click 'Send'
+            > GET: {{URL}}/products                                     => Click 'Send'
+            > GET: {{URL}}/products?featured=true                       => Click 'Send'
+            > GET: {{URL}}/products?featured=true&company=ikea          => Click 'Send'
 
 * Populate Database
     $ node populate // Run a file
