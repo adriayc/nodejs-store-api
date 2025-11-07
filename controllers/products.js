@@ -8,8 +8,6 @@ const getAllProductsStatic = async (req, res) => {
 
 const getAllProducts = async (req, res) => {
   const { featured, company, name, sort } = req.query;
-  console.log(sort);
-
   const queryObject = {};
 
   if (featured) {
