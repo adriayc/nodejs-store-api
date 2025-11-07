@@ -50,6 +50,7 @@ STORE API (Node.js, Express.js and MongoDB)
             > GET: {{URL}}/products                                     => Click 'Send'
             > GET: {{URL}}/products?featured=true                       => Click 'Send'
             > GET: {{URL}}/products?featured=true&company=ikea          => Click 'Send'
+            > GET: {{URL}}/products?featured=true&company=ikea&name=e   => Click 'Send'
 
 * Populate Database
     $ node populate // Run a file
