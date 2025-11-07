@@ -8,8 +8,10 @@ const getAllProductsStatic = async (req, res) => {
   res.status(200).json({ products, nbHits: products.length });
 };
 
-const getAllProducts = (req, res) => {
-  res.status(200).json({ msg: 'products route' });
+const getAllProducts = async (req, res) => {
+  // console.log(req.query);
+  const products = await Product.find(req.query);
+  res.status(200).json({ products, nbHits: products.length });
 };
 
 module.exports = {
