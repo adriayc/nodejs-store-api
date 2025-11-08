@@ -55,6 +55,7 @@ STORE API (Node.js, Express.js and MongoDB)
             > GET: {{URL}}/products?featured=true&company=ikea&name=e&fields=name,price     => Click 'Send'
             > GET: {{URL}}/products?featured=true&company=ikea&name=e&page=1                => Click 'Send' // Default limit 10
             > GET: {{URL}}/products?featured=true&company=ikea&name=e&page=1&limit=20       => Click 'Send'
+            > GET: {{URL}}/products?sort=price&numericFilters=price>40,rating>=4            => Click 'Send'
 
 * Populate Database
     $ node populate // Run a file
